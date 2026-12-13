@@ -1,0 +1,16 @@
+{
+  "name": "vedika",
+  "owner": {
+    "name": "Vedika Intelligence",
+    "url": "https://vedika.io"
+  },
+  "description": "Plugins from Vedika.",
+  "plugins": [
+    {
+      "name": "vedika",
+      "source": "./plugins/vedika",
+      "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
+      "category": "lifestyle"
+    }
+  ]
+}

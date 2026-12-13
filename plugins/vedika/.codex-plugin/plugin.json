@@ -1,0 +1,44 @@
+{
+  "name": "vedika",
+  "version": "0.1.0",
+  "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
+  "author": {
+    "name": "Vedika Intelligence",
+    "url": "https://vedika.io"
+  },
+  "homepage": "https://vedika.io",
+  "repository": "https://github.com/vedika-io/vedika-plugins",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic",
+    "kundli",
+    "panchang",
+    "horoscope",
+    "vastu"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Vedika",
+    "shortDescription": "Astrology and Vastu calculations from your Vedika account.",
+    "longDescription": "Birth charts, dashas, doshas, matching, panchang, muhurta, horoscopes, numerology and Vastu checks, calculated by the Vedika API. Sign in with your own Vedika account; readings are billed to your wallet.",
+    "developerName": "Vedika Intelligence",
+    "category": "Lifestyle",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://vedika.io",
+    "supportURL": "https://vedika.io/contact",
+    "privacyPolicyURL": "https://vedika.io/privacy",
+    "termsOfServiceURL": "https://vedika.io/terms",
+    "defaultPrompt": [
+      "Show my Vedika wallet balance.",
+      "What is the panchang tomorrow in Mumbai?",
+      "Check this room layout for Vastu."
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}

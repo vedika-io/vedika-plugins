@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vedika": {
+      "type": "http",
+      "url": "https://mcp.vedika.io/mcp/apps"
+    }
+  }
+}
