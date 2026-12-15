@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vedika-full",
+  "displayName": "Vedika Full Suite",
+  "description": "The whole Vedika suite for developers: every Vedika tool, including the run-any-operation tool, signed in with your own Vedika account.",
+  "version": "0.2.0",
+  "logo": "./assets/logo.png",
+  "author": "https://vedika.io",
+  "homepage": "https://vedika.io",
+  "repository": "https://github.com/vedika-io/vedika-plugins",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic",
+    "kundli",
+    "panchang",
+    "horoscope",
+    "vastu"
+  ],
+  "suggestedPrompts": [
+    "Show my Vedika wallet balance.",
+    "What is the panchang tomorrow in Mumbai?",
+    "Check this room layout for Vastu."
+  ]
+}

@@ -11,6 +11,12 @@
       "source": "./plugins/vedika",
       "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
       "category": "lifestyle"
+    },
+    {
+      "name": "vedika-full",
+      "source": "./plugins/vedika-full",
+      "description": "The whole Vedika suite for developers: every Vedika tool, including the run-any-operation tool, signed in with your own Vedika account.",
+      "category": "lifestyle"
     }
   ]
 }

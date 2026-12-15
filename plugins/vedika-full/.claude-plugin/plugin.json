@@ -1,0 +1,33 @@
+{
+  "name": "vedika-full",
+  "version": "0.2.0",
+  "description": "The whole Vedika suite for developers: every Vedika tool, including the run-any-operation tool, signed in with your own Vedika account.",
+  "author": {
+    "name": "Vedika Intelligence",
+    "url": "https://vedika.io"
+  },
+  "homepage": "https://vedika.io",
+  "repository": "https://github.com/vedika-io/vedika-plugins",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic",
+    "kundli",
+    "panchang",
+    "horoscope",
+    "vastu"
+  ],
+  "displayName": "Vedika Full Suite",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://github.com/vedika-io/vedika-plugins#readme",
+  "supportUrl": "https://vedika.io/contact",
+  "privacyPolicyUrl": "https://vedika.io/privacy",
+  "termsOfServiceUrl": "https://vedika.io/terms",
+  "network": {
+    "hosts": [
+      "mcp.vedika.io",
+      "vedika.io",
+      "api.vedika.io"
+    ]
+  }
+}

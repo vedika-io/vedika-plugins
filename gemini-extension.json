@@ -1,0 +1,11 @@
+{
+  "name": "vedika",
+  "version": "0.2.0",
+  "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "vedika": {
+      "httpUrl": "https://mcp.vedika.io/mcp/apps"
+    }
+  }
+}

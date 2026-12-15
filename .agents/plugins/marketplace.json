@@ -15,6 +15,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Lifestyle"
+    },
+    {
+      "name": "vedika-full",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vedika-full"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Lifestyle"
     }
   ]
 }
