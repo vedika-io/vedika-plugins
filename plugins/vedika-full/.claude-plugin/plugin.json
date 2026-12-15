@@ -22,12 +22,5 @@
   "documentationUrl": "https://github.com/vedika-io/vedika-plugins#readme",
   "supportUrl": "https://vedika.io/contact",
   "privacyPolicyUrl": "https://vedika.io/privacy",
-  "termsOfServiceUrl": "https://vedika.io/terms",
-  "network": {
-    "hosts": [
-      "mcp.vedika.io",
-      "vedika.io",
-      "api.vedika.io"
-    ]
-  }
+  "termsOfServiceUrl": "https://vedika.io/terms"
 }
