@@ -3,7 +3,7 @@
   "name": "vedika",
   "displayName": "Vedika",
   "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "logo": "./assets/logo.png",
   "author": "https://vedika.io",
   "homepage": "https://vedika.io",

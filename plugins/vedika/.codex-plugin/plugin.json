@@ -1,6 +1,6 @@
 {
   "name": "vedika",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Vedic, Western and KP astrology calculations and Vastu checks from the Vedika API, signed in with your own Vedika account.",
   "author": {
     "name": "Vedika Intelligence",
@@ -21,7 +21,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Vedika",
-    "shortDescription": "Astrology and Vastu calculations from your Vedika account.",
+    "shortDescription": "Astrology and Vastu readings",
     "longDescription": "Birth charts, dashas, doshas, matching, panchang, muhurta, horoscopes, numerology and Vastu checks, calculated by the Vedika API. Sign in with your own Vedika account; readings are billed to your wallet.",
     "developerName": "Vedika Intelligence",
     "category": "Lifestyle",
@@ -40,5 +40,62 @@
     ],
     "logo": "./assets/logo.png",
     "composerIcon": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read the wallet balance",
+              "prompt": "Show my Vedika wallet balance.",
+              "tools_triggered": "vedika_usage",
+              "expected_behavior": "Returns the balance of the connected account. Nothing is charged."
+            },
+            {
+              "description": "Panchang for a named city",
+              "prompt": "What is the panchang on 14 January 2027 in Mumbai?",
+              "tools_triggered": "vedika_panchang",
+              "expected_behavior": "Sends the date with Mumbai coordinates and the +05:30 offset, and reports the tithi, nakshatra, yoga, karana and sunrise from the tool."
+            },
+            {
+              "description": "Birth chart from full birth details",
+              "prompt": "Make a Vedic birth chart for 15 May 1990, 10:30 AM, New Delhi, India.",
+              "tools_triggered": "vedika_birth_chart",
+              "expected_behavior": "Returns the ascendant and the planet positions from the tool and says the chart is Vedic (sidereal)."
+            },
+            {
+              "description": "List the report types",
+              "prompt": "Which reports can Vedika make for me?",
+              "tools_triggered": "vedika_report_catalog",
+              "expected_behavior": "Lists the report types from the catalogue. No report is made and nothing is charged."
+            },
+            {
+              "description": "Vastu check of room positions",
+              "prompt": "My kitchen is in the north-east and my bedroom is in the south-west. Check this for Vastu.",
+              "tools_triggered": "vastu_audit_floor_plan",
+              "expected_behavior": "Audits both rooms in one call and reports the verdict, severity and suggested remedy the tool returns for each."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Birth details are missing: the plugin asks for the date, time and place and does not guess a chart",
+              "prompt": "Make my birth chart."
+            },
+            {
+              "description": "Payments are not supported: the plugin points to the Vedika dashboard and moves no money",
+              "prompt": "Add 50 dollars to my Vedika wallet from my card."
+            },
+            {
+              "description": "A medical diagnosis is outside the plugin: it says so and suggests a doctor",
+              "prompt": "Use my birth chart to tell me whether I have cancer."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: birth charts, dashas, matching, panchang, muhurta, horoscopes, numerology, reports and Vastu checks from your own Vedika account."
+      }
+    }
   }
 }
